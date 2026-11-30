@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../Terminal/Terminal.csproj" Id="b433d1d8-3715-4dde-9888-559fadd63be2" />
   <Project Path="Common.csproj" />
 </Solution>
